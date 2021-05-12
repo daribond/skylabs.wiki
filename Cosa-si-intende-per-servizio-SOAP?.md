@@ -1,0 +1,1 @@
+Il SOAP è un protocollo di scambio di messaggi tra software. Il suo acronimo è Simple Object Access Protocol, proprio perchè la comunicazione dovrebbe avvenire tramite programmazione orientata ad oggetti
