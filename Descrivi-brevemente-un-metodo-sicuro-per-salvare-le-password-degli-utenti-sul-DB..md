@@ -1,0 +1,3 @@
+Uno dei metodi più comuni per salvare una password degli utenti sul DB è quello di utilizzare una funzione HASH come MD5 o SHA1.
+MD5 a differenza di SHA1 consente conoscendo la chiave di crypt di risalire alla password in chiaro, SHA1 invece è un algoritmo alquanto sicuro perchè essendo un hashing basato su funzioni non lineari, non esiste un metodo di decrittografia, quindi il confronto tra le password va effettuato tra entrambi i valori criptati. 
+Personalmente utilizzo il metodo SHA1 per salvare le password in modo da avere la garanzia della sicurezza del dato salvato in caso di furto di dati.
