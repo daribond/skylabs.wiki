@@ -1,0 +1,1 @@
+Un'API REST, nota anche come API RESTful, è un'interfaccia di programmazione di applicazioni (API o Web API) conforme ai vincoli dello stile di architettura REST, che consente l'interazione con servizi web RESTful. REST è l'acronimo di REpresentational State Transfer.
