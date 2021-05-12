@@ -1,0 +1,1 @@
+Un database relazionale è un tipo di database di archiviazione che fornisce accesso a data points correlati tra loro. I database relazionali sono basati sul modello relazionale, un modo intuitivo e diretto di rappresentare i dati nelle tabelle, attraverso appunto a relazioni tra le tabelle tramite Primary Key e Foreign Key
